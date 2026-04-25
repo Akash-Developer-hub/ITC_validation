@@ -1,0 +1,138 @@
+{
+    "__zip_contains__": [
+        "point.sqlite",
+        "multipolygon.sqlite",
+        "multiline.sqlite",
+        "line.sqlite"
+    ],
+    "point.sqlite": [
+        {
+            "type": "table_exists",
+            "table": "point"
+        },
+        {
+            "type": "column_exists",
+            "table": "point",
+            "column": "_ogr_geometry_"
+        },
+        {
+            "type": "is_blob",
+            "table": "point",
+            "column": "_ogr_geometry_"
+        },
+        {
+            "type": "no_nulls",
+            "table": "point",
+            "column": "_ogr_geometry_"
+        },
+        {
+            "type": "column_exists",
+            "table": "point",
+            "column": "osm_id"
+        },
+        {
+            "type": "no_nulls",
+            "table": "point",
+            "column": "osm_id"
+        },
+        {
+            "type": "column_exists",
+            "table": "point",
+            "column": "other_tags"
+        },
+        {
+            "type": "no_nulls",
+            "table": "point",
+            "column": "other_tags"
+        },
+        {
+            "type": "pattern",
+            "table": "point",
+            "column": "other_tags",
+            "regex": ".*\"rankScaler\"=>\"[0-9]+\\.[0-9]+\".*"
+        }
+    ],
+    "multipolygon.sqlite": [
+        {
+            "type": "table_exists",
+            "table": "multipolygon"
+        },
+        {
+            "type": "column_exists",
+            "table": "multipolygon",
+            "column": "_ogr_geometry_"
+        },
+        {
+            "type": "is_blob",
+            "table": "multipolygon",
+            "column": "_ogr_geometry_"
+        },
+        {
+            "type": "no_nulls",
+            "table": "multipolygon",
+            "column": "_ogr_geometry_"
+        }
+    ],
+    "multiline.sqlite": [
+        {
+            "type": "table_exists",
+            "table": "multiline"
+        },
+        {
+            "type": "column_exists",
+            "table": "multiline",
+            "column": "_ogr_geometry_"
+        },
+        {
+            "type": "is_blob",
+            "table": "multiline",
+            "column": "_ogr_geometry_"
+        },
+        {
+            "type": "no_nulls",
+            "table": "multiline",
+            "column": "_ogr_geometry_"
+        },
+        {
+            "type": "column_exists",
+            "table": "multiline",
+            "column": "osm_id"
+        },
+        {
+            "type": "no_nulls",
+            "table": "multiline",
+            "column": "osm_id"
+        }
+    ],
+    "line.sqlite": [
+        {
+            "type": "table_exists",
+            "table": "line"
+        },
+        {
+            "type": "column_exists",
+            "table": "line",
+            "column": "_ogr_geometry_"
+        },
+        {
+            "type": "is_blob",
+            "table": "line",
+            "column": "_ogr_geometry_"
+        },
+        {
+            "type": "no_nulls",
+            "table": "line",
+            "column": "_ogr_geometry_"
+        },
+        {
+            "type": "column_exists",
+            "table": "line",
+            "column": "osm_id"
+        },
+        {
+            "type": "no_nulls",
+            "table": "line",
+            "column": "osm_id"
+        }
+    ]
+}

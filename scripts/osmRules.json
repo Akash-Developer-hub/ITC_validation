@@ -1,0 +1,44 @@
+{
+  "checks": {
+    "id_consistency": true,
+    "maxheight": true,
+    "boundary": true,
+    "highway": true,
+    "hgv_conditional": true
+  },
+  "validate_values": false,
+  "maxheight": {
+    "enabled": true,
+    "allow_feet": false,
+    "units": "m",
+    "min": 2.0,
+    "max": 10.0
+  },
+  "major_highways": ["motorway", "trunk", "primary", "secondary"],
+  "acceptable_highways": ["residential", "service", "tertiary", "unclassified", "living_street"],
+  "day_abbrev": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+  "maxspeed_ranges": {
+    "motorway": [80, 120],
+    "trunk": [60, 100],
+    "primary": [50, 80],
+    "secondary": [40, 70],
+    "residential": [20, 40]
+  },
+  "severity": {
+    "duplicate_id": "error",
+    "maxheight_invalid": "error",
+    "maxheight_missing": "error",
+    "maxheight_unrealistic": "warning",
+    "hgv_invalid_for_major": "error",
+    "hgv_missing": "error",
+    "maxspeed_invalid": "error",
+    "maxspeed_missing": "warning",
+    "maxspeed_unrealistic": "warning",
+    "boundary_incomplete": "warning",
+    "boundary_unexpected": "warning",
+    "admin_level_missing": "warning",
+    "highway_uncommon": "warning",
+    "highway_missing": "warning",
+    "hgv_conditional_invalid": "error"
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "zip": "invalidSqlite.zip",
+  "overall_passed": false,
+  "files": [
+    {
+      "file": "multiline.sqlite",
+      "status": "passed",
+      "rules": [
+        {
+          "type": "table_exists",
+          "table": "multiline",
+          "column": null,
+          "passed": true,
+          "error": null
+        },
+        {
+          "type": "column_exists",
+          "table": "multiline",
+          "column": "_ogr_geometry_",
+          "passed": true,
+          "error": null
+        },
+        {
+          "type": "is_blob",
+          "table": "multiline",
+          "column": "_ogr_geometry_",
+          "passed": true,
+          "error": null
+        },
+        {
+          "type": "no_nulls",
+          "table": "multiline",
+          "column": "_ogr_geometry_",
+          "passed": true,
+          "error": null
+        },
+        {
+          "type": "column_exists",
+          "table": "multiline",
+          "column": "osm_id",
+          "passed": true,
+          "error": null
+        },
+        {
+          "type": "no_nulls",
+          "table": "multiline",
+          "column": "osm_id",
+          "passed": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "file": "multipolygon.sqlite",
+      "status": "failed",
+      "rules": [
+        {
+          "type": "table_exists",
+          "table": "multipolygon",
+          "column": null,
+          "passed": true,
+          "error": null
+        },
+        {
+          "type": "column_exists",
+          "table": "multipolygon",
+          "column": "_ogr_geometry_",
+          "passed": true,
+          "error": null
+        },
+        {
+          "type": "is_blob",
+          "table": "multipolygon",
+          "column": "_ogr_geometry_",
+          "passed": false,
+          "error": "Found 4305 non-blob values"
+        },
+        {
+          "type": "no_nulls",
+          "table": "multipolygon",
+          "column": "_ogr_geometry_",
+          "passed": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "file": "point.sqlite",
+      "status": "failed",
+      "rules": [
+        {
+          "type": "table_exists",
+          "table": "point",
+          "column": null,
+          "passed": true,
+          "error": null
+        },
+        {
+          "type": "column_exists",
+          "table": "point",
+          "column": "_ogr_geometry_",
+          "passed": true,
+          "error": null
+        },
+        {
+          "type": "is_blob",
+          "table": "point",
+          "column": "_ogr_geometry_",
+          "passed": true,
+          "error": null
+        },
+        {
+          "type": "no_nulls",
+          "table": "point",
+          "column": "_ogr_geometry_",
+          "passed": true,
+          "error": null
+        },
+        {
+          "type": "column_exists",
+          "table": "point",
+          "column": "osm_id",
+          "passed": true,
+          "error": null
+        },
+        {
+          "type": "no_nulls",
+          "table": "point",
+          "column": "osm_id",
+          "passed": true,
+          "error": null
+        },
+        {
+          "type": "column_exists",
+          "table": "point",
+          "column": "other_tags",
+          "passed": true,
+          "error": null
+        },
+        {
+          "type": "no_nulls",
+          "table": "point",
+          "column": "other_tags",
+          "passed": true,
+          "error": null
+        },
+        {
+          "type": "pattern",
+          "table": "point",
+          "column": "other_tags",
+          "passed": false,
+          "error": "188104 rows do not match pattern"
+        }
+      ]
+    },
+    {
+      "file": "line.sqlite",
+      "status": "passed",
+      "rules": [
+        {
+          "type": "table_exists",
+          "table": "line",
+          "column": null,
+          "passed": true,
+          "error": null
+        },
+        {
+          "type": "column_exists",
+          "table": "line",
+          "column": "_ogr_geometry_",
+          "passed": true,
+          "error": null
+        },
+        {
+          "type": "is_blob",
+          "table": "line",
+          "column": "_ogr_geometry_",
+          "passed": true,
+          "error": null
+        },
+        {
+          "type": "no_nulls",
+          "table": "line",
+          "column": "_ogr_geometry_",
+          "passed": true,
+          "error": null
+        },
+        {
+          "type": "column_exists",
+          "table": "line",
+          "column": "osm_id",
+          "passed": true,
+          "error": null
+        },
+        {
+          "type": "no_nulls",
+          "table": "line",
+          "column": "osm_id",
+          "passed": true,
+          "error": null
+        }
+      ]
+    }
+  ]
+}
